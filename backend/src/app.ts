@@ -1,7 +1,7 @@
 import express, { Express, Request, Response, NextFunction } from 'express';
 import cors from 'cors';
 import { requestLogger, errorHandler } from './middleware/errorHandler';
-import v1Routes from './routes/v1';
+import routes from './routes';
 
 const app: Express = express();
 
@@ -21,7 +21,7 @@ app.get('/api/health', (req: Request, res: Response) => {
 });
 
 // API Routes v1
-app.use('/api/v1', v1Routes);
+app.use('/api/v1', routes);
 
 // 404 handler
 app.use((req: Request, res: Response) => {
