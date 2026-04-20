@@ -1,9 +1,9 @@
 // Common Button Component
-import React from 'react';
+import { ReactNode } from 'react';
 import './Button.css';
 
 interface ButtonProps {
-  children: React.ReactNode;
+  children: ReactNode;
   onClick?: () => void;
   variant?: 'primary' | 'secondary' | 'danger';
   disabled?: boolean;

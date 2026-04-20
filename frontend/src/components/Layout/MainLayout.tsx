@@ -1,9 +1,9 @@
 // Layout Principal
-import React from 'react';
+import { ReactNode } from 'react';
 import './MainLayout.css';
 
 interface MainLayoutProps {
-  children: React.ReactNode;
+  children: ReactNode;
 }
 
 export function MainLayout({ children }: MainLayoutProps) {

@@ -1,5 +1,5 @@
 // Students Page
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Student } from '../../types';
 import { getStudents } from '../../services/api';
 

@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import studentsRouter from './students';
+import studentsRouter from './v1/students';
 
 const router = Router();
 

@@ -1,5 +1,5 @@
 // App Context
-import React, { createContext, useContext, ReactNode } from 'react';
+import { createContext, useContext, ReactNode } from 'react';
 
 interface AppContextType {
   appName: string;

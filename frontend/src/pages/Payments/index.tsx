@@ -1,5 +1,5 @@
 // Payments Page
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Payment } from '../../types';
 import { getPayments } from '../../services/api';
 

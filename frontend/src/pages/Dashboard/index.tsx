@@ -1,5 +1,5 @@
 // Dashboard Page
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import './Dashboard.css';
 
 export function DashboardPage() {

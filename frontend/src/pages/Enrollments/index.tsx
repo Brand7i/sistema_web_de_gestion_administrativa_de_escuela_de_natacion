@@ -1,5 +1,5 @@
 // Enrollments Page
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Enrollment } from '../../types';
 import { getEnrollments } from '../../services/api';
 

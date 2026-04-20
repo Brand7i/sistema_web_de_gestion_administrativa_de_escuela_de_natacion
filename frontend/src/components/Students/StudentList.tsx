@@ -1,5 +1,4 @@
 // StudentList Component (inside Students module)
-import React from 'react';
 import { Student } from '../../types';
 
 interface StudentListProps {

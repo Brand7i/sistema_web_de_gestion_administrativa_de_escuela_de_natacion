@@ -1,5 +1,4 @@
 // Pagos Component
-import React from 'react';
 import { Payment } from '../../types';
 
 interface PaymentsListProps {

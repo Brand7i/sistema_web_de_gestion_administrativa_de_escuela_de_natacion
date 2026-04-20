@@ -1,5 +1,5 @@
 // Courses Page
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Course } from '../../types';
 import { getCourses } from '../../services/api';
 

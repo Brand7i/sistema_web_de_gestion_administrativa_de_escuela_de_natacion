@@ -1,5 +1,4 @@
 // Cursos Component
-import React from 'react';
 import { Course } from '../../types';
 
 interface CoursesListProps {

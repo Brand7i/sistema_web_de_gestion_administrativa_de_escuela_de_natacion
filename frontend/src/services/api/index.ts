@@ -1,6 +1,6 @@
 // API Service
-import { ENDPOINTS } from '../constants';
-import { Student, Course, Payment, Enrollment } from '../types';
+import { ENDPOINTS } from '../../constants';
+import { Student, Course, Payment, Enrollment } from '../../types';
 
 // Students API
 export async function getStudents(): Promise<Student[]> {
