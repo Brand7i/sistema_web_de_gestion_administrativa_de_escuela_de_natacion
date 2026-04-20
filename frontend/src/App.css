@@ -1,0 +1,17 @@
+.app {
+  text-align: center;
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+}
+
+.app h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.app p {
+  color: #666;
+  font-size: 16px;
+}
