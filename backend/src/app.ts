@@ -1,29 +1,36 @@
-import express, { Express, Request, Response, NextFunction } from 'express';
 import cors from 'cors';
-import { requestLogger, errorHandler } from './middleware/errorHandler';
+import express, { Express, Request, Response } from 'express';
+import { errorHandler, requestLogger } from './middleware/errorHandler';
+import pool from './database';
 import routes from './routes';
 
 const app: Express = express();
 
-// Middleware
 app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(requestLogger);
 
-// Health check route
-app.get('/api/health', (req: Request, res: Response) => {
+app.get('/api/health', async (req: Request, res: Response) => {
+  let database = 'disconnected';
+
+  try {
+    await pool.query('SELECT NOW()');
+    database = 'connected';
+  } catch (error) {
+    database = 'error';
+  }
+
   res.json({
     status: 'OK',
     message: 'Swimming School API is running',
+    database,
     timestamp: new Date().toISOString(),
   });
 });
 
-// API Routes v1
 app.use('/api/v1', routes);
 
-// 404 handler
 app.use((req: Request, res: Response) => {
   res.status(404).json({
     status: 'error',
@@ -32,7 +39,6 @@ app.use((req: Request, res: Response) => {
   });
 });
 
-// Error handler middleware
 app.use(errorHandler);
 
 export default app;

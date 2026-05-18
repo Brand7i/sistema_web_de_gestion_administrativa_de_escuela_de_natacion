@@ -1,33 +1,12 @@
-// Enrollments Page
-import { useEffect, useState } from 'react';
-import { Enrollment } from '../../types';
-import { getEnrollments } from '../../services/api';
+import { PlaceholderPage } from '../../components/PlaceholderPage';
 
 export function EnrollmentsPage() {
-  const [enrollments, setEnrollments] = useState<Enrollment[]>([]);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    loadEnrollments();
-  }, []);
-
-  async function loadEnrollments() {
-    try {
-      const data = await getEnrollments();
-      setEnrollments(data);
-    } finally {
-      setLoading(false);
-    }
-  }
-
-  if (loading) return <div>Cargando...</div>;
-
   return (
-    <div>
-      <h1>Gestión de Inscripciones</h1>
-      <p>Total de inscripciones: {enrollments.length}</p>
-      {/* Agregar lista de inscripciones aquí */}
-    </div>
+    <PlaceholderPage
+      title="Inscripciones"
+      description="Pantalla base para registrar nuevas inscripciones y consultar historial. Por ahora queda como maqueta visual sin datos cargados."
+      actionLabel="Nueva inscripción"
+    />
   );
 }
 

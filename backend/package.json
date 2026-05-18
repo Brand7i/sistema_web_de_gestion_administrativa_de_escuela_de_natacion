@@ -1,5 +1,5 @@
 {
-  "name": "swimming-school-backend",
+  "name": "aquaschool-backend",
   "version": "1.0.0",
   "description": "Backend API para el sistema de gestión administrativa de escuela de natación",
   "main": "dist/index.js",
@@ -7,6 +7,7 @@
     "dev": "ts-node-dev --respawn src/server.ts",
     "build": "tsc",
     "start": "node dist/server.js",
+    "migrate": "node scripts/migrate.js",
     "test": "jest"
   },
   "keywords": [],
